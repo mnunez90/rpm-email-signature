@@ -1,5 +1,8 @@
-# RPM Metro Detroit: email signature images
+# RPM Metro Detroit: email signature
 
-This repository only hosts the public images (logo, icons and social icons) used in the email signatures of Real Property Management Metro Detroit, served through GitHub Pages.
+Public hosting (GitHub Pages) for the email signature of Real Property Management Metro Detroit:
 
-The signature generator and the source files live in the private RPM repository.
+- `index.html`: signature generator. Team members open https://mnunez90.github.io/rpm-email-signature/, fill in their details and copy their signature into Outlook.
+- `img/`: logo, icons and social icons used by the signature.
+
+Only public company information lives here. The source files are kept in the private RPM repository.
